@@ -21,8 +21,29 @@ AI plugins for Unity. Each tool is an agent skill in the open [Agent Skills](htt
 | [Incrementalist](https://github.com/AntreasKouloumis/Incrementalist) | Turns a huge chore into an incremental, from doing it by hand to full automation. | Number go up. |
 | [Vivarist](https://github.com/AntreasKouloumis/Vivarist) | Designs zero-player games around a theme, with optional fake-currency betting. | Seal it. Watch it live. |
 
+## Install
+
+In Claude Code, add the marketplace once and install any tool from it:
+
+```
+/plugin marketplace add AntreasKouloumis/LudoGrade
+/plugin install hitchhunt@ludograde
+```
+
+For other agents, install a tool's skill with `npx skills add AntreasKouloumis/<Tool>`. Each tool's README has its Unity package URL.
+
 ## Status
 
-In development. The tools release one at a time: HitchHunt, JuicePack, WaterCrack, Rogueliter, Incrementalist, Vivarist, SteadyHead.
+| Tool | Skill | Unity package | Evaluated |
+|---|---|---|---|
+| HitchHunt | Yes | Editor, 58 tests | 24 of 24 planted spikes found; blind skill eval |
+| WaterCrack | Yes | Editor, 19 tests | 3 of 3 planted flaws found blind, no false alarms |
+| JuicePack | Yes | Runtime, 17 tests | Next |
+| Rogueliter | Yes | Runtime, 14 tests | Next |
+| Incrementalist | Yes | Runtime, 21 tests | Next |
+| Vivarist | Yes | Runtime, 8 tests | Next |
+| SteadyHead | Yes | Editor, 19 tests | Next |
+
+The tools release one at a time, starting with HitchHunt. Findings from every audit use one shared format: [FINDINGS.md](FINDINGS.md).
 
 Made by [Antreas Kouloumis](https://www.antreaskouloumis.com).

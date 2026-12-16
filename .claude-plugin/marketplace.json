@@ -1,0 +1,139 @@
+{
+  "name": "ludograde",
+  "description": "AI plugins for Unity: audits for frame spikes, game feel, design incentives and XR comfort, and remixes that turn games and chores into roguelites, incrementals and zero-player games.",
+  "owner": {
+    "name": "Antreas Kouloumis"
+  },
+  "plugins": [
+    {
+      "name": "hitchhunt",
+      "source": {
+        "source": "github",
+        "repo": "AntreasKouloumis/HitchHunt"
+      },
+      "description": "Finds frame spikes in Unity Profiler captures and traces each one to the code that caused it, with a sourced fix. Part of LudoGrade.",
+      "version": "0.1.0",
+      "homepage": "https://github.com/AntreasKouloumis/HitchHunt",
+      "keywords": [
+        "unity",
+        "profiler",
+        "performance",
+        "frame spikes",
+        "ludograde"
+      ]
+    },
+    {
+      "name": "juicepack",
+      "source": {
+        "source": "github",
+        "repo": "AntreasKouloumis/JuicePack"
+      },
+      "description": "Audits game feel in a Unity project, action by action, for feedback that is missing, weak or overdone, and fixes it with the project's own tween library. Part of LudoGrade.",
+      "version": "0.1.0",
+      "homepage": "https://github.com/AntreasKouloumis/JuicePack",
+      "keywords": [
+        "unity",
+        "game feel",
+        "juice",
+        "hitstop",
+        "screen shake",
+        "haptics",
+        "ludograde"
+      ]
+    },
+    {
+      "name": "watercrack",
+      "source": {
+        "source": "github",
+        "repo": "AntreasKouloumis/WaterCrack"
+      },
+      "description": "Audits a game design for what it actually rewards and punishes, and where that differs from the play you intended, with fixes tied to documented cases. Part of LudoGrade.",
+      "version": "0.1.0",
+      "homepage": "https://github.com/AntreasKouloumis/WaterCrack",
+      "keywords": [
+        "unity",
+        "game design",
+        "balancing",
+        "incentives",
+        "ludograde"
+      ]
+    },
+    {
+      "name": "steadyhead",
+      "source": {
+        "source": "github",
+        "repo": "AntreasKouloumis/SteadyHead"
+      },
+      "description": "Audits Unity XR scenes for comfort and interaction against Meta's Horizon OS design guidelines: locomotion options, vignettes, camera control, UI distance, target size and spacing, seated play and accessibility. Part of LudoGrade.",
+      "version": "0.1.0",
+      "homepage": "https://github.com/AntreasKouloumis/SteadyHead",
+      "keywords": [
+        "unity",
+        "xr",
+        "vr",
+        "quest",
+        "comfort",
+        "accessibility",
+        "locomotion",
+        "ludograde"
+      ]
+    },
+    {
+      "name": "rogueliter",
+      "source": {
+        "source": "github",
+        "repo": "AntreasKouloumis/Rogueliter"
+      },
+      "description": "Turns a simple game into a score-attack roguelite design with a scoring pipeline, climbing targets, boss rules, a shop and modifiers, named from the source game, plus Unity scaffolding. Part of LudoGrade.",
+      "version": "0.1.0",
+      "homepage": "https://github.com/AntreasKouloumis/Rogueliter",
+      "keywords": [
+        "unity",
+        "roguelite",
+        "roguelike",
+        "scoring",
+        "procedural",
+        "balancing",
+        "ludograde"
+      ]
+    },
+    {
+      "name": "incrementalist",
+      "source": {
+        "source": "github",
+        "repo": "AntreasKouloumis/Incrementalist"
+      },
+      "description": "Turns one enormous, tedious task into an incremental game, from by hand to full automation, with cost curves, unlock points and a pacing check. Part of LudoGrade.",
+      "version": "0.1.0",
+      "homepage": "https://github.com/AntreasKouloumis/Incrementalist",
+      "keywords": [
+        "unity",
+        "incremental",
+        "idle",
+        "clicker",
+        "automation",
+        "pacing",
+        "ludograde"
+      ]
+    },
+    {
+      "name": "vivarist",
+      "source": {
+        "source": "github",
+        "repo": "AntreasKouloumis/Vivarist"
+      },
+      "description": "Designs a zero-player game around a theme, checks with seeded simulations that it is worth watching, and optionally adds a fake-currency betting layer that stays a game. Part of LudoGrade.",
+      "version": "0.1.0",
+      "homepage": "https://github.com/AntreasKouloumis/Vivarist",
+      "keywords": [
+        "unity",
+        "zero-player",
+        "simulation",
+        "spectator",
+        "autobattler",
+        "streaming",
+        "ludograde"
+      ]
+    }
+  ]
+}
