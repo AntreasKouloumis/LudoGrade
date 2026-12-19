@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/icon.png" width="96" alt="LudoGrade"></p>
+
 # LudoGrade
 
 **Built to survive players.**
