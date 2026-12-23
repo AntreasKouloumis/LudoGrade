@@ -48,4 +48,6 @@ For other agents, install a tool's skill with `npx skills add AntreasKouloumis/<
 
 The tools release one at a time, starting with HitchHunt. Findings from every audit use one shared format: [FINDINGS.md](FINDINGS.md).
 
-Made by [Antreas Kouloumis](https://www.antreaskouloumis.com).
+## License
+
+MIT. Made by [Antreas Kouloumis](https://www.antreaskouloumis.com).
